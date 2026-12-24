@@ -31,7 +31,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `41b95c2581` | Tack så mycket! | tahk saw MÜK-ket! | thank you very much |  |
 | `c9865195e4` | Varsågod! | VAHR-shaw-goo! | you're welcome; here you are |  |
 | `1aacc68c9f` | Vad heter du? | vah HAY-ter dew? | what's your name? |  |
-| `480ff37203` | Jag heter Erik. | yah HAY-ter AY-rik. | my name is {Erik/Elsa} |  |
+| `480ff37203` | Jag heter Erik. | yah HAY-ter AY-rik. | my name is Erik |  |
 | `0ff6a8bd52` | Trevligt att träffas! | TRAYV-lit aht TREF-fahs! | nice to meet you |  |
 | `8a9548cace` | Hej då! | hay daw! | goodbye |  |
 | `85814b9653` | Ha det bra! | hah day brah! | bye, take care |  |
@@ -39,7 +39,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `b101f1972e` | Hej! Hur mår du? | hay! hewr mawr dew? | conversation: Hi! How are you? |  |
 | `f6f583770a` | Bra, tack. Och du? | brah, tahk. ok dew? | conversation: I'm fine, thanks. And you? |  |
 | `2b88aedead` | Bra! Vad heter du? | brah! vah HAY-ter dew? | conversation: Fine! What's your name? |  |
-| `5656fa4321` | Jag heter Erik. Och du? | yah HAY-ter AY-rik. ok dew? | conversation: My name is {Erik/Elsa}. And you? |  |
+| `5656fa4321` | Jag heter Erik. Och du? | yah HAY-ter AY-rik. ok dew? | conversation: My name is Erik. And you? |  |
 | `43d9f9981b` | Jag heter Kim. Trevligt att träffas! | yah HAY-ter kim. TRAYV-lit aht TREF-fahs! | conversation: My name is Kim. Nice to meet you! |  |
 
 ## Unit 2 · Getting by
@@ -365,7 +365,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `09eb6ddbf5` | Vilken våning? | VIL-ken VAW-ning? | which floor? |  |
 | `797d6f7747` | God kväll. Jag har en bokning. | goo kvel. yah hahr en BOOK-ning. | conversation: Good evening. I have a reservation. |  |
 | `34f1e7620a` | Vad är namnet? | vah air NAHM-net? | conversation: What's the name? |  |
-| `1b12dc3b2c` | Erik. Ett rum för två nätter. | AY-rik. et rum för tvaw NET-ter. | conversation: {Erik/Elsa}. A room for two nights. |  |
+| `1b12dc3b2c` | Erik. Ett rum för två nätter. | AY-rik. et rum för tvaw NET-ter. | conversation: Erik. A room for two nights. |  |
 | `cdca115290` | Här är nyckeln. Rum tolv. | hair air NÜK-keln. rum tolv. | conversation: Here is the key. Room twelve. |  |
 | `91f853ff09` | Ja. Den börjar klockan sju. | yah. den BÖR-yar KLOK-kahn hwew. | conversation: Yes. It starts at seven. |  |
 | `e8805a6d1e` | Och vad är lösenordet till wifi? | ok vah air LÖ-sen-oor-det til WAI-fai? | conversation: And what's the wifi password? |  |
@@ -606,7 +606,7 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 
 | File name | Swedish | Pronunciation | Meaning | Recorded |
 |---|---|---|---|---|
-| `09de1cf989` | Hej, det är Erik. | hay, day air AY-rik. | hello, this is {Erik/Elsa} |  |
+| `09de1cf989` | Hej, det är Erik. | hay, day air AY-rik. | hello, this is Erik |  |
 | `7cf7a66948` | Vem pratar jag med? | vem PRAH-tar yah may? | who am I speaking to? |  |
 | `64053cdaa0` | Är Kim där? | air kim dair? | is Kim there? |  |
 | `52113b6171` | Ett ögonblick. | et Ö-gon-blik. | one moment |  |
