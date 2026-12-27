@@ -1,6 +1,6 @@
 # Phrases to record: female voice
 
-For a woman: these are the forms a woman says. 0 of 757 recorded so far.
+For a woman: these are the forms a woman says. 0 of 790 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -942,3 +942,41 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ed4aa55aad` | Ring mig! | ring may! | example for mig, dig: Call me! |  |
 | `8e3c7cf6fc` | flicka | FLIK-kah | name of ♪ (letter) |  |
 | `38e23ef5d5` | En flicka. | en FLIK-kah. | example for ♪: A girl. |  |
+
+## Short texts
+
+| File name | Swedish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d2a6eba6ba` | öppet | ÖP-pet | Signs in town: Open |  |
+| `575d6e4a6b` | stängt i dag | stengt ee dahg | Signs in town: Closed today |  |
+| `083da0f209` | utgång | UT-gawng | Signs in town: Exit |  |
+| `ee22a778cc` | toalett | TO-ah-lehtt | Signs in town: Toilet |  |
+| `23353094c7` | apotek | AH-po-tehk | Signs in town: Pharmacy |  |
+| `2c2dcbae63` | hej! jag heter Elsa. | hay! yah HAY-ter EL-sah. | Elsa introduces herself: Hello! My name is Elsa. |  |
+| `b7e67f3a61` | jag bor i Stockholm. | yah boor ee STOK-holm. | Elsa introduces herself: I live in Stockholm. |  |
+| `891a34e9ed` | jag är trettio år, och jag är lärare. | yah air TRET-tee-oo awr, ok yah air LAIR-ah-reh. | Elsa introduces herself: I'm thirty, and I'm a teacher. |  |
+| `fa90c0f122` | jag är gift, och jag har två barn. | yah air yift, ok yah hahr tvaw bahrn. | Elsa introduces herself: I'm married and I have two children. |  |
+| `4cbdd22685` | jag gillar musik. | yah YIL-lar mu-SEEK. | Elsa introduces herself: I like music. |  |
+| `03f19bfd16` | gå till torget, är du snäll. | gaw til TOR-yet, air dew snell. | A shopping list: Please go to the market. |  |
+| `9484639b19` | vi behöver bröd, mjölk och ägg. | vee beh-HÖ-ver bröd, myölk ok eg. | A shopping list: We need bread, milk and eggs. |  |
+| `35da3ff80b` | och ett kilo tomater. | ok et SHI-lo TO-mah-tehr. | A shopping list: And a kilo of tomatoes. |  |
+| `6b9faf8497` | köp inte fisk: det är för dyrt. | shöp IN-teh fisk: day air för dürt. | A shopping list: Don't buy fish: it's too expensive. |  |
+| `205f60b5e7` | tack! vi ses i kväll. | tahk! vee says ee kvel. | A shopping list: Thank you! See you this evening. |  |
+| `a28a090326` | hej! jag är i Göteborg nu. | hay! yah air ee yö-teh-BORY new. | A message from Gothenburg: Hi! I'm in Gothenburg now. |  |
+| `91104a638c` | det är första gången jag är här, och det är mycket vackert. | day air FÖSH-tah GAWN-gehn yah air hair, ok day air MÜK-ket VAHK-kert. | A message from Gothenburg: This is my first time here, and it's very beautiful. |  |
+| `c36bc58619` | i går gick jag på museet. | ee gawr yik yah paw mu-SAY-et. | A message from Gothenburg: Yesterday I went to the museum. |  |
+| `d813efb1f7` | maten är mycket god, och den är billig. | MAH-ten air MÜK-ket goo, ok den air BIL-lig. | A message from Gothenburg: The food is very good, and it's cheap. |  |
+| `8c11f7f3b4` | det ska regna i morgon, så jag stannar på hotellet. | day skah RENG-nah ee MOR-ron, saw yah STAHN-nahr paw HO-tehl-leht. | A message from Gothenburg: Tomorrow it will rain, so I'm staying at the hotel. |  |
+| `0d73dc768d` | jag saknar dig! | yah SAHK-nar day! | A message from Gothenburg: I miss you! |  |
+| `74b084ad53` | hej, älskling! hur mår du i dag? | hay, EL-skling! hewr mawr dew ee dahg? | A message from Grandma: Hello, my dear! How are you today? |  |
+| `002de930fd` | din mamma säger att du har feber. | deen MAHM-mah SAY-er aht dew hahr FAY-ber. | A message from Grandma: Your mum says you have a fever. |  |
+| `783678db00` | drick te och sov mycket. | drik tay ok sawv MÜK-ket. | A message from Grandma: Drink tea and sleep a lot. |  |
+| `64e84ea22a` | gå inte till jobbet i morgon. | gaw IN-teh til YOB-bet ee MOR-ron. | A message from Grandma: Don't go to work tomorrow. |  |
+| `ce7d328784` | jag ber för dig. | yah bair för day. | A message from Grandma: I'm praying for you. |  |
+| `d0573ffa72` | krya på dig! Gud välsigne dig! | KRÜ-ah paw day! gewd vel-SING-neh day! | A message from Grandma: Get well soon. God bless you! |  |
+| `1c659825d5` | en dag gick Anna till torget. | en dahg yik AHN-nah til TOR-yet. | The lost wallet: One day Anna went to the market. |  |
+| `edc7c5a4c1` | plötsligt sa hon: "var är min plånbok?" | PLÖTS-lit sah hon: "vahr air min PLAWN-book?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `69708ab11a` | hon var mycket orolig. | hon vahr MÜK-ket O-ro-lig. | The lost wallet: She was very worried. |  |
+| `e7098aabca` | en man sa: "är det här din plånbok?" | en mahn sah: "air day hair deen PLAWN-book?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `8ea33561f8` | "ja! tack!" sa Anna. | "yah! tahk!" sah AHN-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `5cca67c090` | till slut var hon glad. "tack och lov!" | til slewt vahr hon glahd. "tahk ok lawv!" | The lost wallet: In the end she was happy. “Thank God!” |  |

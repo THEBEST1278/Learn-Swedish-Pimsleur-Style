@@ -616,3 +616,27 @@ return {
   "Broder": L("Brother (old-fashioned; today: bror)", ["Brother"]),
 };
 })();
+
+// Words of the short texts (texts.js).
+Object.assign(window.LEXICON, {
+  "utgång": { en: "exit", match: ["exit"] },
+  "toalett": { en: "a toilet", match: ["toilet"] },
+  "apotek": { en: "a pharmacy", match: ["pharmacy"] },
+  "jättehungrig": { en: "very hungry", match: ["very hungry"] },
+  "snäll": { en: "kind (är du snäll: please)", match: [] },
+  "ägg": { en: "eggs", match: ["eggs"] },
+  "kilo": { en: "a kilo", match: ["a kilo"] },
+  "tomater": { en: "tomatoes", match: ["tomatoes"] },
+  "köp": { en: "buy!", match: ["buy"] },
+  "första": { en: "first", match: ["first"] },
+  "gången": { en: "the time (första gången: the first time)", match: ["time"] },
+  "billig": { en: "cheap", match: ["cheap"] },
+  "stannar": { en: "stay", match: [] },
+  "hotellet": { en: "the hotel", match: ["the hotel"] },
+  "älskling": { en: "darling, dear", match: ["dear"] },
+  "drick": { en: "drink!", match: ["drink"] },
+  "Anna": { en: "Anna (a name)", match: ["anna"] },
+  "sa": { en: "said", match: ["said"] },
+  "hon": { en: "she", match: ["she"] },
+  "orolig": { en: "worried", match: ["worried"] },
+});

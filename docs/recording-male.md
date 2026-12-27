@@ -1,6 +1,6 @@
 # Phrases to record: male voice
 
-For a man: these are the forms a man says. 0 of 757 recorded so far.
+For a man: these are the forms a man says. 0 of 773 recorded so far.
 
 How to record: a quiet room, phone about a hand's width from your mouth, normal everyday speed. Say each phrase once, the way you would in real life. Leave about half a second of silence before and after.
 
@@ -942,3 +942,24 @@ Save each recording with the **file name** shown (for example `1a2b3c4d5e.m4a`; 
 | `ed4aa55aad` | Ring mig! | ring may! | example for mig, dig: Call me! |  |
 | `8e3c7cf6fc` | flicka | FLIK-kah | name of ♪ (letter) |  |
 | `38e23ef5d5` | En flicka. | en FLIK-kah. | example for ♪: A girl. |  |
+
+## Short texts
+
+| File name | Swedish | Pronunciation | Meaning | Recorded |
+|---|---|---|---|---|
+| `d2a6eba6ba` | öppet | ÖP-pet | Signs in town: Open |  |
+| `575d6e4a6b` | stängt i dag | stengt ee dahg | Signs in town: Closed today |  |
+| `083da0f209` | utgång | UT-gawng | Signs in town: Exit |  |
+| `ee22a778cc` | toalett | TO-ah-lehtt | Signs in town: Toilet |  |
+| `23353094c7` | apotek | AH-po-tehk | Signs in town: Pharmacy |  |
+| `35dcab3620` | hej! förlåt, jag är sen. | hay! för-LAWT, yah air sayn. | A friend who's late: Hi! Sorry, I'm late. |  |
+| `c9bcb84965` | det regnar mycket. | day RENG-nar MÜK-ket. | A friend who's late: It's raining a lot. |  |
+| `9dee1c9578` | jag är på bussen. | yah air paw BUS-sen. | A friend who's late: I'm on the bus. |  |
+| `d425e37812` | jag är på kaféet om tio minuter. | yah air paw kah-FAY-et om TEE-oo mi-NEW-ter. | A friend who's late: I'll be at the café in ten minutes. |  |
+| `999c08f148` | jag är jättehungrig! vi ses! | yah air YET-teh-hun-grig! vee says! | A friend who's late: I'm very hungry! See you soon! |  |
+| `1c659825d5` | en dag gick Anna till torget. | en dahg yik AHN-nah til TOR-yet. | The lost wallet: One day Anna went to the market. |  |
+| `edc7c5a4c1` | plötsligt sa hon: "var är min plånbok?" | PLÖTS-lit sah hon: "vahr air min PLAWN-book?" | The lost wallet: Suddenly she said: “Where is my wallet?” |  |
+| `69708ab11a` | hon var mycket orolig. | hon vahr MÜK-ket O-ro-lig. | The lost wallet: She was very worried. |  |
+| `e7098aabca` | en man sa: "är det här din plånbok?" | en mahn sah: "air day hair deen PLAWN-book?" | The lost wallet: A man said: “Is this your wallet?” |  |
+| `8ea33561f8` | "ja! tack!" sa Anna. | "yah! tahk!" sah AHN-nah. | The lost wallet: “Yes! Thank you!” said Anna. |  |
+| `5cca67c090` | till slut var hon glad. "tack och lov!" | til slewt vahr hon glahd. "tahk ok lawv!" | The lost wallet: In the end she was happy. “Thank God!” |  |
